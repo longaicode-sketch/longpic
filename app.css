@@ -66,3 +66,7 @@ body:has(.pdfbar) .toasts{bottom:auto;top:64px}
 
 /* ---------- Dán chữ để nghe ---------- */
 .danb{display:flex;gap:8px;margin-bottom:8px}.danb button{flex:1}textarea.dan{width:100%;box-sizing:border-box;font-size:16px;line-height:1.5;padding:10px 12px;border:1px solid var(--line);border-radius:10px;resize:none;background:#fff;color:var(--ink)}
+
+/* ---------- Dịch ---------- */
+body.tts .toasts{bottom:calc(150px + var(--sb,0px))}.trbar{grid-template-columns:minmax(0,1fr);background:#fff;border-bottom:1px solid var(--line);padding:8px 10px;display:grid;gap:8px;flex:none}.trbar[hidden]{display:none}.trbar>div{display:flex;gap:8px;align-items:center}.trbar select{flex:1;min-width:0;min-height:40px;font-size:16px}.trbar button{min-height:42px;padding:4px 12px;font-size:14.5px}.trbar .primary{flex:1}.trbar .on{background:#e5ecff;border-color:var(--acc);color:var(--acc);font-weight:600}.rd .goc{color:var(--mut);font-size:.86em;margin-bottom:.2em}
+.trbar small{color:var(--mut);font-size:12.5px;line-height:1.35}

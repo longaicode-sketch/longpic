@@ -21714,3 +21714,18 @@ git://github.com/imaya/zlib.js.git
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
  * THE SOFTWARE.
  */
+
+
+==============================
+bergamot-translator 0.4.5 và các mô hình Firefox Translations (Mozilla)
+Giấy phép: Mozilla Public License 2.0, https://www.mozilla.org/MPL/2.0/
+Mã nguồn: https://github.com/browsermt/bergamot-translator, https://github.com/mozilla/translations
+Dùng nguyên bản, không sửa.
+
+==============================
+franc (franc-min, trigrams) - Giấy phép MIT, Copyright (c) Titus Wormer
+Mã nguồn: https://github.com/wooorm/franc
+
+==============================
+Dữ liệu nhận diện chữ tessdata_fast (Tesseract OCR) - Giấy phép Apache License 2.0
+Mã nguồn: https://github.com/tesseract-ocr/tessdata_fast
