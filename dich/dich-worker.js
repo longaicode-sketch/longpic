@@ -10,14 +10,19 @@ function engine(glue, wasm) {
     importScripts(glue);
   });
 }
+/** Cặp câu gốc và câu dịch do bộ dịch cho biết, đổi từ vị trí byte sang vị trí chữ. */
+function link(x, src, trg) {
+  const pos = t => { const b = new TextEncoder().encode(t), d = new TextDecoder(); return b.length === t.length ? k => k : k => d.decode(b.subarray(0, k)).length; }, a = pos(src), b = pos(trg), out = [];
+  for (let k = 0, n = x.size(); k < n; k++) { const s = x.getSourceSentence(k), t = x.getTranslatedSentence(k); if (s.end > s.begin && t.end > t.begin) out.push([a(s.begin), a(s.end), b(t.begin), b(t.end)]); } return out;
+}
 const DO = {
   async open({ glue, wasm, route }) {
     M = await engine(glue, wasm); S = new M.BlockingService({ cacheSize: 0 });
     for (const f of route) { const v = new M.AlignedMemoryList(); (f.vocab ? [f.vocab] : [f.src, f.trg]).forEach(b => v.push_back(mem(b, 64))); R.push(new M.TranslationModel(CONFIG, mem(f.model, 256), mem(f.lex, 64), v, null)); }
   },
-  tr({ texts, html }) {
+  tr({ texts, html, pairs }) {
     const I = new M.VectorString(), O = new M.VectorResponseOptions(); for (const t of texts) { I.push_back(t); O.push_back({ alignment: false, html: !!html, qualityScores: false }); }
-    const r = R.length > 1 ? S.translateViaPivoting(R[0], R[1], I, O) : S.translate(R[0], I, O), out = texts.map((_, i) => r.get(i).getTranslatedText()); r.delete(); I.delete(); O.delete(); return out;
+    const r = R.length > 1 ? S.translateViaPivoting(R[0], R[1], I, O) : S.translate(R[0], I, O), out = texts.map((_, i) => { const x = r.get(i), text = x.getTranslatedText(); return pairs ? { text, pairs: link(x, texts[i], text) } : text; }); r.delete(); I.delete(); O.delete(); return out;
   }
 };
 self.onmessage = async e => { const { id, name, args } = e.data; try { self.postMessage({ id, ok: await DO[name](args) }); } catch (x) { self.postMessage({ id, error: typeof x === 'number' ? 'Bộ dịch gặp lỗi hoặc máy không đủ bộ nhớ.' : x?.message || String(x) }); } };
