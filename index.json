@@ -65,33 +65,32 @@
    ]
   },
   "az-en": {
-   "type": "base-memory",
-   "source": "models/az-en/next26-distil-bt_euvrgq58RB2_-glyT2Rfdg/exported",
-   "bytes": 25807442,
+   "source": "models/az-en/h1-2025_Tm4nvtoLQnakAWSGhBZ-eA/exported",
+   "bytes": 15426172,
    "files": [
     {
-     "role": "lexicalShortlist",
+     "role": "lex",
      "name": "lex.50.50.azen.s2t.bin.gz",
-     "gz": 2443914,
-     "size": 4900988,
-     "sha256": "87de8787fd716caa0ec7002386a34c4c7961f285bc7c31c07c2b92aefaac4e9e",
-     "sha256gz": "739cf8b907f115becbc7b1d957c839d2644515505a53557e09e4be66cd87f729"
+     "gz": 2267101,
+     "size": 4820648,
+     "sha256": "d534a8a29537e2539cac09d23360f27291765a030d424e108b9b0cabaa593672",
+     "sha256gz": "fcec2d0efcfc107b308f2ccae5db745a33e26bc74041da9d608ce48dc166633a"
     },
     {
      "role": "model",
      "name": "model.azen.intgemm.alphas.bin.gz",
-     "gz": 22943831,
-     "size": 31561787,
-     "sha256": "defaed6e089f588a605810b032d870b508e6909a5cc4bc2ca27c3ab35e42ef7a",
-     "sha256gz": "2d7c26afd03e33f84ebed89baca5b7b81c83f58b4b8b0ff83e5ffa40c48842d9"
+     "gz": 12740106,
+     "size": 17141051,
+     "sha256": "fff0b00229e42e3df56be33ec903013aea80dbdd8fc0c3673f6249ab6102490f",
+     "sha256gz": "c0fc1137ed90669723eb2037492aaf372d2f63f1da69530ee8c89dd0af786913"
     },
     {
      "role": "vocab",
      "name": "vocab.azen.spm.gz",
-     "gz": 419697,
-     "size": 841510,
-     "sha256": "9065e106522376e53819f42a3611b2a7e2357b5b9b97f29d0bfe5fe7ed7a1b90",
-     "sha256gz": "3104529a329df6c77c7fa2215dfe0fa7b94997d71913c8366102f57ac73646a5"
+     "gz": 418965,
+     "size": 835773,
+     "sha256": "9ae0beed517ad39a95b4e1ae95be4ddfdeba8b004139886d40a3a50874e16aa6",
+     "sha256gz": "c4b9a5e131bffde4d5934ea73b64eb46b3312726c97afeee8d3493d199e7db8c"
     }
    ]
   },
@@ -653,6 +652,36 @@
     }
    ]
   },
+  "hbs-en": {
+   "source": "models/hbs-en/hbs_d85wHYN_SUmGIqekvLSNjA/exported",
+   "bytes": 25938230,
+   "files": [
+    {
+     "role": "lex",
+     "name": "lex.50.50.hbsen.s2t.bin.gz",
+     "gz": 2578631,
+     "size": 5155408,
+     "sha256": "dccff06320cb87aaa6f93c246038b453d0d0c6f47fa3acd1162f104ac6a2c43f",
+     "sha256gz": "a6bd3bdd8c979cba468d81c2b51c7ecf7127caf003c81c221d58cc8fed5ffdba"
+    },
+    {
+     "role": "model",
+     "name": "model.hbsen.intgemm.alphas.bin.gz",
+     "gz": 22949263,
+     "size": 31561787,
+     "sha256": "744c61ec0b987c44717f192fcebda7c2a1ac34f5cbfb56672771d28ff79c82c7",
+     "sha256gz": "0d8d96f70543bbe38ade511f50082a4620835f31b571c0d8e7aafb59fa6232c0"
+    },
+    {
+     "role": "vocab",
+     "name": "vocab.hbsen.spm.gz",
+     "gz": 410336,
+     "size": 817335,
+     "sha256": "320561e2cef014a6d626a64822add3a387c91f609f23ea3b7f421d194075c14c",
+     "sha256gz": "43b9a29ee78dbbd87528eac7a34d7237add158ceab6b95e6584b8c3f7e22414d"
+    }
+   ]
+  },
   "he-en": {
    "type": "tiny",
    "source": "models/he-en/h1-2025_IZKPrf3xQaKu56F3zmH0cw/exported",
@@ -1118,6 +1147,36 @@
     }
    ]
   },
+  "nb-en": {
+   "source": "models/nb-en/h1-2025_YKogHXi6Q4es3P7fEWEaBw/exported",
+   "bytes": 15911406,
+   "files": [
+    {
+     "role": "lex",
+     "name": "lex.50.50.nben.s2t.bin.gz",
+     "gz": 2308582,
+     "size": 4517876,
+     "sha256": "cc07976874c905e859918be71d3fe993c9ec8696d986db2418bb1a16ff4ea500",
+     "sha256gz": "0b80d2283d85c453f02e5ec63488359247f3e47669ff2a5d01c9bebf54df20eb"
+    },
+    {
+     "role": "model",
+     "name": "model.nben.intgemm.alphas.bin.gz",
+     "gz": 13193689,
+     "size": 17141051,
+     "sha256": "00ab7b969156f6c948be59dad4755e47a24eeb31aa39f02f1de7bce43081cc2a",
+     "sha256gz": "61d94f5f3a514f6b54fa488f0de97ca8edea40509eab8bbfd3f25ba565353874"
+    },
+    {
+     "role": "vocab",
+     "name": "vocab.nben.spm.gz",
+     "gz": 409135,
+     "size": 802367,
+     "sha256": "23eb1743070efac5a447f4f72aafda69b1985af272cece85a2f0bb08e6fcdeef",
+     "sha256gz": "0801a124577a9f303084ac70c25513bbecf9e478d81493b97c0a8186a769e196"
+    }
+   ]
+  },
   "nl-en": {
    "type": "base-memory",
    "source": "models/nl-en/retrain_hr_JbTCb42HREGvK8d6aOCjFQ/exported",
@@ -1146,6 +1205,36 @@
      "size": 807708,
      "sha256": "c09588ca5662b230ed65bd39a07f58d9f7dd21c3a19e4aeb1bff39bf3b297c56",
      "sha256gz": "12c2bb8bf4d7b39cba7dc1b3eb16232ea29f1325e963eb9a29d7cc886c306599"
+    }
+   ]
+  },
+  "nn-en": {
+   "source": "models/nn-en/statmt_xxxxxxxxRxSxxxxxxxxxxA/exported",
+   "bytes": 11466454,
+   "files": [
+    {
+     "role": "lex",
+     "name": "lex.50.50.nnen.s2t.bin.gz",
+     "gz": 731899,
+     "size": 1506236,
+     "sha256": "b19abe7154430c1ee321e29391b14b2752c3350c3fbfcd1caf1ef7a0f9a30a97",
+     "sha256gz": "da94ec4e1b149c79cfa02f52b3041461a4d5334fbe69ab6adcaa6b56c04f8679"
+    },
+    {
+     "role": "model",
+     "name": "model.nnen.intgemm.alphas.bin.gz",
+     "gz": 10465158,
+     "size": 12980780,
+     "sha256": "17550943381bdfae30b1d8ee29b33b2da2c9ae4d4b9749e2e66b2946e27dce7d",
+     "sha256gz": "54ede4b47a2505768667938d2f41f480a30bd99ef5bf7fbcf5298bb8172065a2"
+    },
+    {
+     "role": "vocab",
+     "name": "vocab.nnen.spm.gz",
+     "gz": 269397,
+     "size": 510942,
+     "sha256": "14625622062046b7c44eb79652efb113518bf4b52fa1b98a949934b7a94b0273",
+     "sha256gz": "d7f93e11e24510aae532480e46b7f88839f401207dc6b22e3814c5d719997c47"
     }
    ]
   },
