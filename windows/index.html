@@ -17,21 +17,21 @@ ol{margin:0;padding-left:22px;color:#cfd8ea}li{margin:6px 0}small{display:block;
 <body>
 <main>
 <img src="../icon-192.png" alt="">
-<h1>LongPic 1.3.2 cho Windows</h1>
+<h1>LongPic 1.3.3 cho Windows</h1>
 <p>Windows 10 và 11, bản 64-bit. Dung lượng 204 MB.</p>
 <button id="tai">Tải bộ cài (.exe)</button>
 <progress id="pg" max="1" value="0" hidden></progress>
 <p id="tt" role="status"></p>
 <ol>
 <li>Bấm nút trên và giữ trang này mở đến khi tải xong.</li>
-<li>Mở tệp <b>LongPic-Cai-dat-1.3.2.exe</b> trong thư mục Tải xuống.</li>
+<li>Mở tệp <b>LongPic-Cai-dat-1.3.3.exe</b> trong thư mục Tải xuống.</li>
 <li>Nếu Windows cảnh báo vì bộ cài chưa có chữ ký số, bấm <b>More info</b> (Thông tin thêm), rồi <b>Run anyway</b> (Vẫn chạy).</li>
 </ol>
-<small>SHA-256: 85145d6c2ebb452157187898632fa206435975123b99f1d5c255321500777807</small>
+<small>SHA-256: b0b5bae28d19f84abe7043f325e3ac6eaae451074c811d5160f08c98969c42d2</small>
 </main>
 <script>
 // GitHub không nhận tệp trên 100 MB nên bộ cài được chia thành 5 phần. Trang này tải, ghép và kiểm tra mã trước khi lưu.
-const GOC = 'https://raw.githubusercontent.com/longaicode-sketch/longpic/c66b64750ff869036d0befe9de21900176d3de9e/LongPic-1.3.2.phan', N = 5, TONG = 203804194, MA = '85145d6c2ebb452157187898632fa206435975123b99f1d5c255321500777807';
+const GOC = 'https://raw.githubusercontent.com/longaicode-sketch/longpic/f0c9db1fdfa235c92cccad26c2f24efea988edd4/LongPic-1.3.3.phan', N = 5, TONG = 203801206, MA = 'b0b5bae28d19f84abe7043f325e3ac6eaae451074c811d5160f08c98969c42d2';
 const $ = i => document.getElementById(i), noi = (t, loi) => { $('tt').textContent = t; $('tt').className = loi ? 'loi' : ''; }, parts = [];
 async function phan(i, bao) {
   for (let lan = 0; ; lan++) try {
@@ -46,7 +46,7 @@ $('tai').onclick = async () => {
     for (let i = 0; i < N; i++) { parts[i] ||= await phan(i, ve); xong += parts[i].size; ve(0); }
     noi('Đang kiểm tra tệp'); const b = new Blob(parts, { type: 'application/octet-stream' }), h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', await b.arrayBuffer()))].map(x => x.toString(16).padStart(2, '0')).join('');
     if (h !== MA) { parts.length = 0; throw new Error('ma'); }
-    const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'LongPic-Cai-dat-1.3.2.exe'; document.body.append(a); a.click(); a.remove(); noi('Đã tải xong. Mở tệp trong thư mục Tải xuống để cài.'); $('tai').textContent = 'Lưu lại lần nữa';
+    const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'LongPic-Cai-dat-1.3.3.exe'; document.body.append(a); a.click(); a.remove(); noi('Đã tải xong. Mở tệp trong thư mục Tải xuống để cài.'); $('tai').textContent = 'Lưu lại lần nữa';
   } catch (e) { noi(e.message === 'ma' ? 'Tệp tải về không đúng mã kiểm tra nên không được lưu. Hãy bấm tải lại.' : 'Mất kết nối khi đang tải. Hãy bấm tải lại, phần đã xong được giữ nguyên.', true); $('tai').textContent = 'Tải lại'; }
   $('tai').disabled = false;
 };
