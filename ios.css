@@ -25,3 +25,5 @@ dialog.cm{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-heigh
 /* Nắn phẳng */
 .se-net path{fill:none;stroke:#4d8dff;stroke-width:1.4;opacity:.9}.se-net circle{fill:rgba(255,255,255,.85);stroke:#2857e0;stroke-width:2}.se-wide{flex:1 1 100%}.se-bar .se-check{font-size:14px;color:#dbe4ff}@media(max-width:480px){.se-tabs button{font-size:14px;padding:6px 2px}}
 .kb dialog.se{top:var(--vt);bottom:auto;height:var(--vh);padding-bottom:0}
+/* Thanh dưới có sáu nút khi mở ảnh, PDF */
+.dock button{min-width:0;white-space:nowrap;padding-left:1px;padding-right:1px}@media(max-width:400px){.dock button{font-size:11.6px}}@media(max-width:350px){.dock{padding-left:1px;padding-right:1px}.dock button{font-size:10.2px;letter-spacing:-.1px}}

@@ -1,0 +1,2 @@
+import{a as t,s as a,z as s}from"./chunk-L5JXOZQC.js";var c=o=>async(...e)=>(await import("./exporters-docx-DU3GC7BU.js"))[o](...e),m=c("docxFromText"),d=c("docxFromLines"),i=c("blankDocx"),p=async(o,e)=>s(await t("fs:saveAs",{name:a(o)+".txt",bytes:new TextEncoder().encode("\uFEFF"+e.replace(/\n/g,`\r
+`))})),f=async(o,e)=>s(await t("fs:saveAs",{name:a(o)+".docx",bytes:e}));export{m as a,d as b,i as c,p as d,f as e};
